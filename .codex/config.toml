@@ -1,0 +1,29 @@
+# .codex/config.toml · Configuración multiagente para Codex CLI en Centro LIBRE Marquelia
+# Por defecto seguro: solo lectura, sin red en workspace-write y confirmación antes de comandos.
+
+sandbox_mode = "read-only"
+approval_policy = "on-request"
+
+[sandbox_workspace_write]
+network_access = false
+
+# Perfil para sesiones de programación de apoyo (usar con -p apoyo o flags explícitos)
+[profiles.apoyo]
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+model_reasoning_effort = "medium"
+# model = "gpt-6.2-sol"
+
+# Perfil para sesiones de auditoría independiente estándar (solo lectura estricto)
+[profiles.auditor]
+sandbox_mode = "read-only"
+approval_policy = "never"
+model_reasoning_effort = "high"
+# model = "gpt-6.2-sol"
+
+# Perfil para auditorías críticas (PRs con etiqueta requiere-auditoria: SQL, cifrado, auth, sync, CSP)
+[profiles.auditor_critico]
+sandbox_mode = "read-only"
+approval_policy = "never"
+model_reasoning_effort = "high"
+# model = "gpt-6.2-astra"
