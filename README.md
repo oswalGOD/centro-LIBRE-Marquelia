@@ -4,6 +4,8 @@ Aplicación para el Centro LIBRE Marquelia. El primer módulo es la **lista de a
 
 Es una aplicación web instalable (PWA): se instala desde el navegador en Windows, Android e iPad/iPhone, funciona sin conexión a internet y no requiere tiendas de aplicaciones ni pagos.
 
+> **Derechos reservados.** Este repositorio es privado y el código no puede copiarse ni reutilizarse sin autorización (ver [`LICENSE`](LICENSE)). La publicación se hace desde un VPS con Dokploy: ver [`docs/despliegue-dokploy.md`](docs/despliegue-dokploy.md).
+
 ## Qué hace hoy
 
 - **Perfiles y roles**: Coordinadora, Asesora Psicoemocional y Asesora Jurídica (identificadores internos de rol: «Psicóloga» y «Abogada», que no cambian), cada perfil con su PIN. La Coordinadora puede ver toda la información y administra los perfiles; la Asesora Psicoemocional y la Asesora Jurídica pueden ver solo las actividades que crean o facilitan.

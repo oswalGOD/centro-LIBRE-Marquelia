@@ -1,0 +1,16 @@
+Copyright (c) 2026 Oswaldo. Todos los derechos reservados.
+Copyright (c) 2026 Oswaldo. All rights reserved.
+
+Este software y su documentación son propiedad de su titular y se proporcionan
+únicamente para uso del Centro LIBRE Marquelia. Queda prohibido copiar,
+modificar, distribuir, sublicenciar, publicar o utilizar este software, total
+o parcialmente, sin autorización previa y por escrito del titular.
+
+This software and its documentation are proprietary and provided solely for
+use by Centro LIBRE Marquelia. Copying, modification, distribution,
+sublicensing, publication or use of this software, in whole or in part, is
+prohibited without the prior written permission of the copyright holder.
+
+Los componentes de terceros incluidos en js/vendor/ (jsQR, Tesseract.js,
+qrcode-generator y otros) conservan sus propias licencias de código abierto.
+Third-party components bundled in js/vendor/ keep their own open-source licenses.
